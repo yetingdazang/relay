@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "id": "20261215-093159-arachne-agent-design",
+  "source_hash": "f93651ae7c9987821080e524408db145d9a8ac9e545c54d1b49ef4c778277ea7",
+  "files": {
+    "manifest.json": "7f9d6a4ecdd50d6cf9ea48a10121b24bef6693b6adf8a20dd697cf60fc85e102",
+    "note.md": "5b1e6f5b97773661c1436a496fd9a2fedc895e70dfc221455a85875292852ee2"
+  },
+  "category": "settling",
+  "result": "imported_and_backup_restore_verified"
+}
